@@ -5,6 +5,6 @@
 
 - Please refer to snapshot below
 
- ![Stock list](https://github.com/Vishwajeetk87/Myportfolio/blob/main/doc/stock%20_list.png)
+ ![Stock list](https://github.com/Vishwajeetk87/Myportfolio/blob/main/doc/stock_list.png)
 
 - Download Python 3.7  [here](https://www.python.org/downloads/)
